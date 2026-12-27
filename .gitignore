@@ -1,0 +1,9 @@
+.env
+data/
+.venv/
+.tools/
+__pycache__/
+.DS_Store
+id_*
+*.pem
+*.key

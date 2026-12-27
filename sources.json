@@ -1,0 +1,472 @@
+[
+ {
+  "name": "Google Trends",
+  "category": "Research",
+  "url": "https://trends.google.com",
+  "purpose": "Trending searches in India",
+  "method": "trends",
+  "feed": "",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "Exploding Topics",
+  "category": "Research",
+  "url": "https://explodingtopics.com",
+  "purpose": "Emerging trends",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Glimpse",
+  "category": "Research",
+  "url": "https://meetglimpse.com",
+  "purpose": "Search trend discovery",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "AnswerThePublic",
+  "category": "Research",
+  "url": "https://answerthepublic.com",
+  "purpose": "Audience questions",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "AlsoAsked",
+  "category": "Research",
+  "url": "https://alsoasked.com",
+  "purpose": "Related search questions",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Reddit",
+  "category": "Research",
+  "url": "https://reddit.com",
+  "purpose": "Audience questions and discussions",
+  "method": "reddit",
+  "feed": "",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "Product Hunt",
+  "category": "Research",
+  "url": "https://producthunt.com",
+  "purpose": "New AI tools and products",
+  "method": "rss",
+  "feed": "https://www.producthunt.com/feed",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "Feedly",
+  "category": "Research",
+  "url": "https://feedly.com",
+  "purpose": "News monitoring",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Moneycontrol",
+  "category": "Indian finance & investing",
+  "url": "https://moneycontrol.com",
+  "purpose": "Indian stock market and finance",
+  "method": "news",
+  "feed": "",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "Economic Times",
+  "category": "Indian finance & investing",
+  "url": "https://economictimes.indiatimes.com",
+  "purpose": "Business and economy",
+  "method": "rss",
+  "feed": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Mint",
+  "category": "Indian finance & investing",
+  "url": "https://livemint.com",
+  "purpose": "Personal finance and economy",
+  "method": "rss",
+  "feed": "https://www.livemint.com/rss/money",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "Business Standard",
+  "category": "Indian finance & investing",
+  "url": "https://business-standard.com",
+  "purpose": "Financial developments",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Value Research",
+  "category": "Indian finance & investing",
+  "url": "https://valueresearchonline.com",
+  "purpose": "Mutual funds",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Groww",
+  "category": "Indian finance & investing",
+  "url": "https://groww.in",
+  "purpose": "Investing education",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Zerodha Varsity",
+  "category": "Indian finance & investing",
+  "url": "https://zerodha.com/varsity",
+  "purpose": "Stock market education",
+  "method": "rss",
+  "feed": "https://zerodha.com/varsity/feed/",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "SEBI",
+  "category": "Indian finance & investing",
+  "url": "https://sebi.gov.in",
+  "purpose": "Regulations and investor protection",
+  "method": "rss",
+  "feed": "https://www.sebi.gov.in/sebirss.xml",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "RBI",
+  "category": "Indian finance & investing",
+  "url": "https://rbi.org.in",
+  "purpose": "Banking and monetary policy",
+  "method": "rss",
+  "feed": "https://rbi.org.in/pressreleases_rss.xml",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "AMFI",
+  "category": "Indian finance & investing",
+  "url": "https://amfiindia.com",
+  "purpose": "Mutual fund industry data",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "OpenAI News",
+  "category": "AI",
+  "url": "https://openai.com/news",
+  "purpose": "AI launches",
+  "method": "rss",
+  "feed": "https://openai.com/news/rss.xml",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Google DeepMind",
+  "category": "AI",
+  "url": "https://deepmind.google",
+  "purpose": "AI research",
+  "method": "rss",
+  "feed": "https://deepmind.google/blog/rss.xml",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Anthropic News",
+  "category": "AI",
+  "url": "https://anthropic.com/news",
+  "purpose": "AI developments",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Hugging Face",
+  "category": "AI",
+  "url": "https://huggingface.co",
+  "purpose": "AI models and tools",
+  "method": "rss",
+  "feed": "https://huggingface.co/blog/feed.xml",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "The Rundown AI",
+  "category": "AI",
+  "url": "https://therundown.ai",
+  "purpose": "Daily AI news",
+  "method": "news",
+  "feed": "",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "There's An AI For That",
+  "category": "AI",
+  "url": "https://theresanaiforthat.com",
+  "purpose": "Discover AI tools",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "FutureTools",
+  "category": "AI",
+  "url": "https://futuretools.io",
+  "purpose": "AI tool directory",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "MIT Technology Review",
+  "category": "AI",
+  "url": "https://technologyreview.com",
+  "purpose": "Future AI developments",
+  "method": "rss",
+  "feed": "https://www.technologyreview.com/feed/",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "TechCrunch",
+  "category": "Tech, startups & future",
+  "url": "https://techcrunch.com",
+  "purpose": "Global tech and startups",
+  "method": "rss",
+  "feed": "https://techcrunch.com/feed/",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "The Verge",
+  "category": "Tech, startups & future",
+  "url": "https://theverge.com",
+  "purpose": "Consumer technology",
+  "method": "rss",
+  "feed": "https://www.theverge.com/rss/index.xml",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Wired",
+  "category": "Tech, startups & future",
+  "url": "https://wired.com",
+  "purpose": "Technology and future trends",
+  "method": "rss",
+  "feed": "https://www.wired.com/feed/rss",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Ars Technica",
+  "category": "Tech, startups & future",
+  "url": "https://arstechnica.com",
+  "purpose": "Technology analysis",
+  "method": "rss",
+  "feed": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Hacker News",
+  "category": "Tech, startups & future",
+  "url": "https://news.ycombinator.com",
+  "purpose": "Emerging technology discussions",
+  "method": "hackernews",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Inc42",
+  "category": "Tech, startups & future",
+  "url": "https://inc42.com",
+  "purpose": "Indian startup ecosystem",
+  "method": "rss",
+  "feed": "https://inc42.com/feed/",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "YourStory",
+  "category": "Tech, startups & future",
+  "url": "https://yourstory.com",
+  "purpose": "Indian entrepreneurs",
+  "method": "rss",
+  "feed": "https://yourstory.com/feed",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "NASSCOM",
+  "category": "Tech, startups & future",
+  "url": "https://nasscom.in",
+  "purpose": "Indian IT and technology trends",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "LinkedIn",
+  "category": "Career, jobs & salary",
+  "url": "https://linkedin.com",
+  "purpose": "Professional and industry trends",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Naukri",
+  "category": "Career, jobs & salary",
+  "url": "https://naukri.com",
+  "purpose": "Indian job market",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "Indeed India",
+  "category": "Career, jobs & salary",
+  "url": "https://in.indeed.com",
+  "purpose": "Job and salary research",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Glassdoor",
+  "category": "Career, jobs & salary",
+  "url": "https://glassdoor.co.in",
+  "purpose": "Salary and company insights",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "World Economic Forum",
+  "category": "Career, jobs & salary",
+  "url": "https://weforum.org",
+  "purpose": "Future jobs and industries",
+  "method": "news",
+  "feed": "",
+  "daily": true,
+  "enabled": true
+ },
+ {
+  "name": "Coursera",
+  "category": "Career, jobs & salary",
+  "url": "https://coursera.org",
+  "purpose": "Emerging skills and learning",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Microsoft WorkLab",
+  "category": "Career, jobs & salary",
+  "url": "https://worklab.microsoft.com",
+  "purpose": "AI and workplace trends",
+  "method": "news",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "YouTube Studio",
+  "category": "Instagram & YouTube research",
+  "url": "https://studio.youtube.com",
+  "purpose": "Video research and analytics",
+  "method": "link",
+  "feed": "",
+  "daily": true,
+  "enabled": false
+ },
+ {
+  "name": "YouTube Trends",
+  "category": "Instagram & YouTube research",
+  "url": "https://youtube.com/trends",
+  "purpose": "Popular recent Shorts (needs free YouTube API key)",
+  "method": "youtube",
+  "feed": "",
+  "daily": false,
+  "enabled": true
+ },
+ {
+  "name": "vidIQ",
+  "category": "Instagram & YouTube research",
+  "url": "https://vidiq.com",
+  "purpose": "YouTube keyword research",
+  "method": "link",
+  "feed": "",
+  "daily": true,
+  "enabled": false
+ },
+ {
+  "name": "TubeBuddy",
+  "category": "Instagram & YouTube research",
+  "url": "https://tubebuddy.com",
+  "purpose": "YouTube optimisation",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Instagram Creators",
+  "category": "Instagram & YouTube research",
+  "url": "https://creators.instagram.com",
+  "purpose": "Instagram creator resources",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ },
+ {
+  "name": "Meta Business Suite",
+  "category": "Instagram & YouTube research",
+  "url": "https://business.facebook.com",
+  "purpose": "Content management and analytics",
+  "method": "link",
+  "feed": "",
+  "daily": false,
+  "enabled": false
+ }
+]

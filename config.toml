@@ -1,0 +1,46 @@
+[general]
+port = 8787
+review_scripts = true          # check each script before its video is made
+posts_per_day = 2              # 2 or 3
+generate_at = "06:00"          # your computer's local time
+audience_timezone = "Asia/Kolkata"   # where your viewers are
+posting_hours = [8, 13, 18, 21]          # candidate hours in audience_timezone; the best ones are learned
+platforms = ["youtube", "instagram"]
+channel_name = "Future Money"
+disclaimer = "Educational only. Not SEBI-registered investment advice."
+disclaimer_hi = "केवल जानकारी के लिए। यह SEBI-पंजीकृत निवेश सलाह नहीं है।"
+audience = "India"
+
+[llm]
+url = "http://127.0.0.1:11434"
+model = "qwen2.5:7b"           # low on memory? use "llama3.2:3b"
+
+hindi_model = "gemma3:4b"      # writes Hindi / Hinglish narration
+
+[voice]
+engine = "edge"                # "edge" (natural, needs internet) or "say" (macOS, offline)
+preset = "en-IN-PrabhatNeural"   # pick on the Settings page
+edge_voice = "en-IN-PrabhatNeural"
+use_recordings = false
+say_voice = "Rishi"
+rate = "+12%"
+pitch = "+0Hz"
+
+[style]
+background = "photos"          # "photos" (free stock), "mine" (assets/backgrounds), "plain"
+music = "beat"                 # "beat" (built in), "mine" (assets/music), "none"
+sound_effects = true
+
+[niches]
+ai = ["ai", "artificial intelligence", "chatgpt", "openai", "anthropic", "gemini", "llm", "agent", "automation", "robot"]
+personal_finance = ["budget", "savings", "debt", "credit", "salary", "tax", "itr", "emi", "loan", "upi", "ppf", "epf", "fixed deposit", "insurance", "inflation", "money", "retirement", "mortgage"]
+investing = ["stock", "stocks", "market", "invest", "investing", "sip", "mutual fund", "nifty", "sensex", "sebi", "rbi", "repo rate", "ipo", "etf", "index fund", "dividend", "gold", "crypto", "bitcoin", "interest rate", "earnings"]
+tech_future = ["tech", "startup", "chip", "semiconductor", "quantum", "ev", "battery", "space", "isro", "apple", "google", "microsoft", "nvidia", "future"]
+career = ["career", "job", "jobs", "hiring", "layoff", "layoffs", "resume", "interview", "fresher", "placement", "remote work", "skills", "upskill", "side hustle"]
+
+# The list of websites lives in sources.json. Change it on the dashboard's Sources page.
+[sources]
+geo = "IN"
+subreddits = ["IndiaInvestments", "personalfinanceindia", "IndianStockMarket", "developersIndia", "StartUpIndia", "artificial"]
+news_searches = ["personal finance India", "stock market India", "artificial intelligence India", "jobs hiring India"]
+instagram_hashtags = []        # Meta limits to 30 different tags per 7 days
